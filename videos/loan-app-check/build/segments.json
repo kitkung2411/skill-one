@@ -1,0 +1,18 @@
+[
+  {"id": 1, "scene": "hook_phone", "th": "กู้สามหมื่น ได้เงินจริงหมื่นแปด", "en": "Borrow 30,000, actually get 18,000"},
+  {"id": 2, "scene": "hook_calendar", "th": "แล้วหกวันต้องคืนครบสามหมื่น นี่แหละแอปกู้เงินเถื่อนครับ วันนี้มาดูวิธีจับให้ได้ก่อนโดน", "en": "and repay all 30,000 in six days. That's an illegal loan app. Here's how to spot one before you get caught."},
+  {"id": 3, "scene": "five_signs", "th": "จำห้าสัญญาณนี้ไว้ครับ", "en": "Remember these five signs."},
+  {"id": 4, "scene": "sign1_ad", "th": "ข้อหนึ่ง โฆษณาง่ายเกินจริง อนุมัติร้อยเปอร์เซ็นต์ ติดแบล็กลิสต์ก็กู้ได้ ไม่ถามรายได้สักคำ", "en": "One: ads that are too easy. 100% approval, blacklisted is fine, no income check at all."},
+  {"id": 5, "scene": "sign2_permission", "th": "ข้อสอง ขอเข้าถึงรายชื่อ รูปภาพ หรือตำแหน่ง แอปกู้เงินไม่จำเป็นต้องรู้ว่าเพื่อนเราเป็นใคร ขอแบบนี้ ปิดแล้วลบทิ้งเลย", "en": "Two: it asks for your contacts, photos or location. A loan app doesn't need to know your friends. Close it and delete it."},
+  {"id": 6, "scene": "sign3_fee", "th": "ข้อสาม ให้โอนก่อน จะเรียกค่าประกัน ค่ามัดจำ หรือค่าดำเนินการ ตำรวจย้ำว่าผู้ให้บริการที่ได้รับอนุญาต ไม่เรียกเงินก่อนปล่อยกู้", "en": "Three: pay first. Insurance, deposit or processing fees. Police say licensed lenders never charge before lending."},
+  {"id": 7, "scene": "sign4_daily", "th": "ข้อสี่ บอกแต่ยอดผ่อนรายวัน ไม่บอกดอกเบี้ยต่อปี", "en": "Four: only a daily payment, no yearly interest rate."},
+  {"id": 8, "scene": "math_board", "th": "ลองคิดดู กู้สามหมื่น ได้หมื่นแปด เสียเพิ่มหมื่นสองในหกวัน เท่ากับดอกเกือบเจ็ดสิบเปอร์เซ็นต์ในไม่ถึงอาทิตย์", "en": "Do the math: borrow 30,000, get 18,000, pay 12,000 extra in six days. Almost 70% interest in under a week."},
+  {"id": 9, "scene": "cap_chart", "th": "ถ้าคนปล่อยกู้ไม่มีใบอนุญาต กฎหมายให้คิดได้ไม่เกินสิบห้าเปอร์เซ็นต์ต่อปี", "en": "If the lender has no license, the law caps interest at 15% a year."},
+  {"id": 10, "scene": "sign5_search", "th": "ข้อห้า ไม่มีชื่อบริษัท ไม่มีใบอนุญาต ก่อนโหลดให้เอาชื่อบริษัทไปค้นในเว็บแบงก์ชาติ ไม่เจอชื่อ อย่ากู้", "en": "Five: no company name, no license. Search the company on the Bank of Thailand website first. Not listed? Don't borrow."},
+  {"id": 11, "scene": "loop_debt", "th": "ถ้าโดนไปแล้ว อย่ากู้ที่ใหม่มาโปะที่เก่า", "en": "Already caught? Don't borrow new money to pay the old loan."},
+  {"id": 12, "scene": "evidence", "th": "เก็บแชตกับสลิปไว้ทุกใบ อย่าส่งรูปบัตรหรือเซลฟี่ถือบัตรเพิ่ม", "en": "Keep every chat and slip. Don't send more ID photos or ID selfies."},
+  {"id": 13, "scene": "hotline_1441", "th": "โดนขู่หรือโดนประจาน แจ้งสายด่วนหนึ่งสี่สี่หนึ่ง หรือแจ้งความได้เลย เพราะการเอาหนี้ไปบอกคนอื่นผิดกฎหมายทวงหนี้", "en": "Threatened or shamed? Call 1441 or file a police report. Telling others about your debt breaks the debt collection law."},
+  {"id": 14, "scene": "hotline_1213", "th": "อยากปรึกษาเรื่องหนี้ โทรแบงก์ชาติหนึ่งสองหนึ่งสาม", "en": "For debt advice, call the Bank of Thailand at 1213."},
+  {"id": 15, "scene": "family_share", "th": "ส่งคลิปนี้ให้คนในบ้านไว้ เพราะคนที่โดนมักไม่กล้าบอกใคร", "en": "Send this to your family. People who get caught often tell no one."},
+  {"id": 16, "scene": "outro", "th": "แล้วคุณล่ะ เคยเจอแอปแบบไหนในห้าข้อนี้ คอมเมนต์บอกกันหน่อยครับ", "en": "What about you? Which of these five have you seen? Tell us in the comments."}
+]
