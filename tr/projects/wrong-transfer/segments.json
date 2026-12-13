@@ -1,0 +1,20 @@
+[
+  {"id": 1, "scene": "hook_notify", "th": "มีคนโอนเงินผิดเข้ามาห้าหมื่น", "en": "Someone sent 50,000 to your account by mistake."},
+  {"id": 2, "scene": "hook_kind", "th": "ถ้าคุณใจดีโอนคืนเอง", "en": "If you kindly send it back yourself,"},
+  {"id": 3, "scene": "hook_suspect", "whoosh": true, "th": "คุณอาจกลายเป็นผู้ต้องหาครับ", "en": "you could end up a suspect."},
+  {"id": 4, "scene": "four_steps", "whoosh": true, "th": "ทำแบบนี้แทน จำสี่ข้อนี้ไว้ครับ", "en": "Do this instead. Remember these four steps."},
+  {"id": 5, "scene": "s1_dontspend", "whoosh": true, "th": "ข้อหนึ่ง อย่าเอาเงินนั้นไปใช้ กฎหมายถือว่าเป็นลาภมิควรได้ ต้องคืนเจ้าของ", "en": "One: don't spend it. By law it's undue enrichment and must go back to the owner."},
+  {"id": 6, "scene": "s1_law", "th": "ถ้ารู้ว่าไม่ใช่ของเราแล้วยังเอาไปใช้ อาจผิดฐานยักยอก โทษจำคุกสูงสุดปีครึ่ง", "en": "Spend it knowing it isn't yours and it may be misappropriation, up to 18 months in jail."},
+  {"id": 7, "scene": "s2_donttransfer", "whoosh": true, "th": "ข้อสอง อย่าโอนคืนเอง โดยเฉพาะถ้าเขาให้โอนไปบัญชีอื่นที่ไม่ใช่บัญชีที่โอนมา", "en": "Two: don't send it back yourself, especially to a different account than the one it came from."},
+  {"id": 8, "scene": "s2_flow", "th": "เงินก้อนนั้นอาจเป็นเงินที่แก๊งหลอกมาจากเหยื่อ ถ้าเราโอนต่อ บัญชีเราจะกลายเป็นทางผ่านเงิน", "en": "That money may be stolen from a scam victim. Pass it on and your account becomes a money route,"},
+  {"id": 9, "scene": "s2_frozen", "th": "หรือบัญชีม้า แล้วอาจโดนอายัดบัญชีได้", "en": "a mule account, and it could be frozen."},
+  {"id": 10, "scene": "s3_loan", "whoosh": true, "th": "ข้อสาม ระวังมุกเงินกู้ บางแก๊งโอนเงินเข้ามาก่อน แล้วอ้างว่าเรากู้ ทวงคืนพร้อมดอกเบี้ยรายวัน", "en": "Three: watch for the loan trick. Some gangs send money first, claim you borrowed it, then demand daily interest."},
+  {"id": 11, "scene": "s3_nointerest", "th": "เราไม่ได้ทำสัญญากู้ ก็ไม่ต้องจ่ายดอกให้ใคร", "en": "No loan contract, no interest to pay anyone."},
+  {"id": 12, "scene": "s4_bank", "whoosh": true, "th": "ข้อสี่ ติดต่อธนาคารของเราทันที แจ้งว่ามีเงินเข้าผิด", "en": "Four: contact your own bank right away and report the wrong transfer."},
+  {"id": 13, "scene": "s4_return", "th": "ธนาคารจะประสานกับธนาคารของคนโอน แล้วคืนเงินกลับไปทางเดิมให้", "en": "Your bank works with the sender's bank and returns the money the way it came."},
+  {"id": 14, "scene": "evidence", "th": "เก็บสลิป แคปหน้าจอ และเลขที่แจ้งเรื่องไว้", "en": "Keep the slip, screenshots and your report number."},
+  {"id": 15, "scene": "pressure", "whoosh": true, "th": "ถ้ามีคนโทรมาเร่ง ขู่ หรือส่งลิงก์ให้กด อย่ากด", "en": "If someone rushes you, threatens you or sends a link, don't tap it."},
+  {"id": 16, "scene": "hotline", "th": "แจ้งสายด่วนหนึ่งสี่สี่หนึ่งได้เลย", "en": "Call the 1441 hotline."},
+  {"id": 17, "scene": "question", "whoosh": true, "th": "ส่งคลิปนี้ให้คนในบ้านไว้ แล้วคุณล่ะ เคยมีเงินโอนผิดเข้ามาไหม คอมเมนต์บอกกันหน่อยครับ", "en": "Share this with your family. Has money ever landed in your account by mistake? Tell us in the comments."},
+  {"id": 18, "scene": "follow", "th": "กดติดตามไว้ มีเรื่องรู้ทันโจรแบบนี้มาเล่าให้ฟังอีกเรื่อยๆ ครับ", "en": "Follow for more ways to stay ahead of scammers."}
+]

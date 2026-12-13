@@ -1,0 +1,25 @@
+{
+  "voice": {
+    "provider": "elevenlabs",
+    "voice_name": "GarnGluay - Thai Storyteller",
+    "voice_id": "W2zHAa9mXG1beuuELFLS",
+    "model_id": "eleven_v4",
+    "language_code": "th",
+    "voice_settings": {"stability": 0.5, "similarity_boost": 0.8, "speed": 1.0},
+    "api_key_env": "ELEVENLABS_API_KEY",
+    "notes": "Only eleven_v4, eleven_v4_turbo, eleven_v3 support Thai. GarnGluay speaks ~11 Thai chars/sec; speed 1.2 barely changes it. Key lacks user_read permission, so credit balance can't be checked."
+  },
+  "fallback_voice": {
+    "provider": "edge-tts",
+    "voice": "th-TH-NiwatNeural",
+    "rate": "+15%",
+    "notes": "Free, ~15 chars/sec. Used only for drafts/timing tests."
+  },
+  "video": {"width": 1080, "height": 1920, "fps": 30, "codec": "libx264 crf 19 yuv420p", "audio": "aac 160k 44.1kHz, loudnorm I=-14 TP=-1.5"},
+  "font": {"family": "Kanit", "weights": ["Bold", "SemiBold", "Medium"], "license": "SIL OFL 1.1", "path": "tr/pipeline/fonts"},
+  "script": {
+    "target_chars": "850-1150 Thai chars (~80-100 s with GarnGluay)",
+    "structure": ["hook (1 sentence, counter-intuitive or shocking number)", "numbered points (4-5)", "what to do / hotline", "question for comments", "follow CTA"],
+    "no_story_section": true
+  }
+}

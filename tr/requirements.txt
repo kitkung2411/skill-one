@@ -1,0 +1,7 @@
+pillow==13.0.0
+numpy==2.4.6
+requests==2.34.2
+pythainlp==5.4.1
+edge-tts==7.4.2
+imageio-ffmpeg==0.8.2
+yt-dlp==2026.12.6
