@@ -12,10 +12,10 @@
 | `design-system.md` | สี ตัวละคร ฉาก ชิ้นกราฟิก layout ซับ การเคลื่อนไหว เสียง และสเปกปก |
 | `pipeline/` | โค้ด render: `gfx.py` (วาด), `render.py` (ประกอบคลิป), `tts_eleven.py` (เสียง ElevenLabs), `tts.py` (เสียงสำรอง edge-tts), `cover_template.py` (ปก), `fonts/` (Kanit + OFL) |
 | `projects/loan-app-check/` | คลิป "แอปกู้เงินเถื่อน ดูยังไง?" (เสร็จแล้ว): สคริปต์, segments, scenes, ปก |
-| `projects/wrong-transfer/` | คลิป "มีคนโอนเงินผิดเข้าบัญชี ควรทำยังไง?" (ภาพเสร็จ รอสร้างเสียง GarnGluay) |
+| `projects/wrong-transfer/` | คลิป "มีคนโอนเงินผิดเข้าบัญชี ควรทำยังไง?" (เสร็จแล้ว): สคริปต์, segments, scenes, ปก |
 | `requirements.txt`, `setup.sh` | ติดตั้งเครื่องมือใน session ใหม่ |
 
-ไฟล์ MP4/PNG ที่ render แล้วไม่ได้คัดลอกมาซ้ำ อยู่ที่ `videos/loan-app-check/`
+ไฟล์ MP4/PNG ที่ render แล้วไม่ได้คัดลอกมาซ้ำ อยู่ที่ `videos/loan-app-check/` และ `videos/wrong-transfer/`
 
 ## ขั้นตอนการทำงานที่ผู้ใช้ต้องการ
 
@@ -60,8 +60,8 @@ $PY render.py $WORK video     # คลิปเต็ม $WORK/final.mp4 (~30 �
 - เปิด preview/เฟรมจริงดูว่าข้อความไทยไม่ล้นขอบ ไม่ทับกัน ไม่ทับแถบซับ
 - ข้อจำกัด: ตรวจการออกเสียงเองไม่ได้ ให้ผู้ใช้ฟังยืนยัน
 
-## สถานะล่าสุด (12 ธ.ค. 2026)
+## สถานะล่าสุด (13 ธ.ค. 2026)
 
 - `loan-app-check`: เสร็จ คลิป 1:45 นาที เสียง GarnGluay + ปก (`videos/loan-app-check/`)
-- `wrong-transfer`: สคริปต์ v2 อนุมัติแล้ว (hook ใหม่ + คำถาม + ชวนติดตาม), 18 ฉากตรวจ layout แล้ว, **ยังไม่ได้สร้างเสียง** เพราะ `ELEVENLABS_API_KEY` หายจาก session ต่อไปต้อง: รัน `tts_eleven.py` → `render.py video` → ทำปก
+- `wrong-transfer`: เสร็จ คลิป 1:31 นาที (90.6 วิ) เสียง GarnGluay ความเร็ว 1.0, -15.3 LUFS + ปก (`videos/wrong-transfer/`) รอผู้ใช้ฟังยืนยันการออกเสียง
 - ผู้ใช้ยังไม่ได้ตัดสินใจว่าจะเร่งเสียง GarnGluay ให้คลิปสั้นลงหรือไม่ (เสนอ atempo 1.2 ไว้)
