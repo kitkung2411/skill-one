@@ -1,0 +1,16 @@
+[
+  {"id": 1, "scene": "hook", "th": "ผ่อนของศูนย์เปอร์เซ็นต์ ดีจริงไหม", "en": "Is 0% installment really a good deal?"},
+  {"id": 2, "scene": "four_points", "whoosh": true, "th": "ดีครับ ถ้าไม่พลาดสี่ข้อนี้", "en": "Yes, if you don't miss these four points."},
+  {"id": 3, "scene": "s1_ontime", "whoosh": true, "th": "ข้อหนึ่ง ศูนย์เปอร์เซ็นต์ก็ต่อเมื่อจ่ายครบทุกงวดตรงเวลา", "en": "One: it's only 0% if you pay every installment in full and on time."},
+  {"id": 4, "scene": "s1_rate", "th": "ธนาคารเขียนไว้ในเงื่อนไขเลยว่า ต้องจ่ายเต็มจำนวนภายในวันครบกำหนด ไม่งั้นโดนดอกเบี้ยบัตรสิบหกเปอร์เซ็นต์ต่อปี", "en": "Banks put it in the terms: pay the full amount by the due date, or pay 16% a year card interest."},
+  {"id": 5, "scene": "s2_cash", "whoosh": true, "th": "ข้อสอง ถามราคาเงินสดก่อน บางร้านซื้อเงินสดได้ส่วนลดมากกว่า", "en": "Two: ask the cash price first. Some shops give a bigger discount for cash."},
+  {"id": 6, "scene": "s2_hidden", "th": "ถ้าราคาผ่อนแพงกว่าราคาสด ส่วนต่างนั้นก็คือดอกเบี้ยที่ซ่อนอยู่", "en": "If the installment price is higher, the difference is hidden interest."},
+  {"id": 7, "scene": "s3_limit", "whoosh": true, "th": "ข้อสาม วงเงินบัตรถูกกันไว้เต็มจำนวน ผ่อนมือถือสามหมื่น วงเงินหายไปสามหมื่นตั้งแต่วันแรก", "en": "Three: the full amount is held on your card. A 30,000 phone takes 30,000 of your limit from day one."},
+  {"id": 8, "scene": "s3_emergency", "th": "ถ้ามีเรื่องฉุกเฉิน อาจไม่เหลือวงเงินให้ใช้", "en": "In an emergency, you may have no credit left."},
+  {"id": 9, "scene": "s4_paylater", "whoosh": true, "th": "ข้อสี่ ผ่อนผ่านแอปหรือเพย์เลเตอร์ ไม่ใช่ศูนย์เปอร์เซ็นต์เสมอ", "en": "Four: app installments and Pay Later aren't always 0%."},
+  {"id": 10, "scene": "s4_bot", "th": "แบงก์ชาติพบว่าบางเจ้ามีดอกเบี้ยกับค่าธรรมเนียมแฝง รวมกันสูงถึงสามสิบห้าเปอร์เซ็นต์", "en": "The Bank of Thailand found some charge hidden interest and fees of up to 35%."},
+  {"id": 11, "scene": "todo", "whoosh": true, "th": "ก่อนกดผ่อน อ่านเงื่อนไขให้จบ รวมยอดผ่อนทุกอย่างต่อเดือนว่าไหวไหม แล้วตั้งตัดบัญชีอัตโนมัติ จะได้ไม่ลืมจ่าย", "en": "Before you tap, read the terms, add up all monthly installments, and set auto-debit so you never miss one."},
+  {"id": 12, "scene": "complain", "th": "ถ้าเจอค่าธรรมเนียมที่ไม่ได้บอกไว้ ร้องเรียนแบงก์ชาติที่หนึ่งสองหนึ่งสามได้ครับ", "en": "Found a fee nobody told you about? Complain to the Bank of Thailand at 1213."},
+  {"id": 13, "scene": "question", "whoosh": true, "th": "แล้วคุณล่ะ ตอนนี้ผ่อนศูนย์เปอร์เซ็นต์อยู่กี่อย่าง คอมเมนต์บอกกันหน่อยครับ", "en": "How many 0% installments are you paying now? Tell us in the comments."},
+  {"id": 14, "scene": "follow", "th": "กดติดตามไว้ มีเรื่องเงินใกล้ตัวแบบนี้มาเล่าให้ฟังอีกเรื่อยๆ ครับ", "en": "Follow for more everyday money tips."}
+]

@@ -1,0 +1,16 @@
+[
+  {"id": 1, "scene": "hook", "th": "เงินเฟ้อคืออะไร ทำให้เงินเราหายไปได้ยังไง", "en": "What is inflation, and how does it make your money disappear?"},
+  {"id": 2, "scene": "malee", "whoosh": true, "th": "ลองดูเรื่องของป้ามาลีครับ ป้าเก็บเงินแสนไว้ในออมทรัพย์ ตัวเลขในสมุดไม่เคยลดลง", "en": "Meet Auntie Malee. She keeps 100,000 baht in savings, and the number never goes down."},
+  {"id": 3, "scene": "basket", "th": "แต่ปีนี้ป้าบ่นว่า ทำไมซื้อของได้น้อยลง", "en": "But this year she asks why her money buys less."},
+  {"id": 4, "scene": "define", "whoosh": true, "th": "นี่แหละครับเงินเฟ้อ คือราคาสินค้าโดยรวมแพงขึ้น เงินเท่าเดิมเลยซื้อของได้น้อยลง", "en": "That's inflation: overall prices rise, so the same money buys less."},
+  {"id": 5, "scene": "cpi", "th": "เดือนพฤศจิกายนปีนี้ เงินเฟ้อไทยอยู่ที่สามจุดหนึ่งสามเปอร์เซ็นต์ เดือนก่อนหน้าขึ้นไปถึงสามจุดเก้า สูงสุดในรอบกว่าสามปี", "en": "Thai inflation was 3.13% in November. October hit 3.9%, the highest in over three years."},
+  {"id": 6, "scene": "math", "whoosh": true, "th": "แล้วเงินป้าหายไปตรงไหน ออมทรัพย์ให้ดอกราวศูนย์จุดสองห้าเปอร์เซ็นต์ เงินแสนได้ดอกปีละสองร้อยห้าสิบบาท", "en": "So where did her money go? Savings pay about 0.25%, so 100,000 earns 250 baht a year."},
+  {"id": 7, "scene": "math_gap", "th": "แต่ของที่เคยซื้อด้วยเงินแสน ตอนนี้ต้องจ่ายเพิ่มราวสามพันหนึ่งร้อย ส่วนต่างเกือบสามพันบาท คือเงินที่หายไปโดยไม่มีใครหยิบ", "en": "But what cost 100,000 now costs about 3,100 more. Nearly 3,000 baht vanished without anyone taking it."},
+  {"id": 8, "scene": "rice", "whoosh": true, "th": "ถ้าเงินเฟ้อปีละสามเปอร์เซ็นต์ไปเรื่อยๆ ราคาของจะเพิ่มเป็นสองเท่าในราวยี่สิบสี่ปี ข้าวจานละห้าสิบ ก็จะกลายเป็นร้อย", "en": "At 3% a year, prices double in about 24 years. A 50-baht plate of rice becomes 100."},
+  {"id": 9, "scene": "target", "whoosh": true, "th": "เงินเฟ้อเป็นเรื่องปกติ แบงก์ชาติตั้งเป้าไว้หนึ่งถึงสามเปอร์เซ็นต์ต่อปี", "en": "Inflation is normal. The Bank of Thailand targets 1 to 3% a year."},
+  {"id": 10, "scene": "shrink", "th": "ปัญหาคือถ้าเงินเราโตช้ากว่านี้ เงินจะมีค่าน้อยลงทุกปี", "en": "The problem is when your money grows slower than that. It loses value every year."},
+  {"id": 11, "scene": "todo", "whoosh": true, "mood": "hope", "th": "เงินฉุกเฉินเก็บออมทรัพย์ได้ เพราะถอนง่าย ส่วนเงินที่ไม่ได้ใช้อีกนาน ลองศึกษาทางเลือกที่ผลตอบแทนสูงกว่า แต่ดูความเสี่ยงก่อน", "en": "Keep emergency money in savings for easy access. For money you won't need for a while, look at higher-return options, but check the risk first."},
+  {"id": 12, "scene": "warn", "th": "ใครการันตีผลตอบแทนสูงแบบไม่เสี่ยง ให้สงสัยไว้ก่อน ปรึกษาเรื่องเงินได้ที่แบงก์ชาติหนึ่งสองหนึ่งสามครับ", "en": "Be suspicious of anyone guaranteeing high returns with no risk. For money advice, call the Bank of Thailand at 1213."},
+  {"id": 13, "scene": "question", "whoosh": true, "th": "แล้วคุณล่ะ ปีนี้ของอะไรที่รู้สึกว่าแพงขึ้นที่สุด คอมเมนต์บอกกันหน่อยครับ", "en": "What feels most expensive to you this year? Tell us in the comments."},
+  {"id": 14, "scene": "follow", "th": "กดติดตามไว้ มีเรื่องเงินใกล้ตัวแบบนี้มาเล่าให้ฟังอีกเรื่อยๆ ครับ", "en": "Follow for more everyday money tips."}
+]

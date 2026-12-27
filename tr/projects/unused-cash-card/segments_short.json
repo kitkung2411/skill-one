@@ -1,0 +1,30 @@
+[
+ {
+  "id": 1,
+  "scene": "hook",
+  "mood": "hope",
+  "th": "บัตรกดเงินสดที่ไม่เคยกดเลยสักบาท ไม่ได้แปลว่าไม่มีผลอะไรนะครับ",
+  "en": "A cash card you've never used isn't necessarily harmless."
+ },
+ {
+  "id": 3,
+  "scene": "d1",
+  "whoosh": true,
+  "th": "ข้อแรก มันกินโควตาสินเชื่อ คนที่รายได้ต่ำกว่าสามหมื่น มีสินเชื่อส่วนบุคคลแบบนี้ได้ไม่เกินสามเจ้า วงเงินไม่เกินหนึ่งเท่าครึ่งของรายได้ บัตรที่ไม่ได้ใช้ ก็นับเป็นหนึ่งเจ้า",
+  "en": "One: it uses up your quota. Earning under 30,000, you can hold this kind of loan from at most three lenders, up to 1.5x income. An unused card still counts as one."
+ },
+ {
+  "id": 8,
+  "scene": "summary",
+  "whoosh": true,
+  "th": "สรุปสั้นๆ ไม่ใช้ไม่ทำให้คะแนนเสีย แต่กินโควตา อาจมีค่าธรรมเนียม และเสี่ยงบัตรหาย",
+  "en": "In short: unused won't hurt your score, but it uses quota, may have fees, and can be lost."
+ },
+ {
+  "id": 9,
+  "scene": "ask",
+  "whoosh": true,
+  "th": "แล้วคุณล่ะ มีบัตรที่ไม่ได้ใช้เก็บไว้กี่ใบ คอมเมนต์บอกกันหน่อยครับ",
+  "en": "How many unused cards do you have? Tell us in the comments."
+ }
+]

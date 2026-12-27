@@ -1,0 +1,83 @@
+[
+ {
+  "id": 1,
+  "scene": "hook",
+  "face": "shock",
+  "th": "ประหยัดวันนี้ อาจทำให้ต้องจ่ายแพงกว่าเดิมในวันหน้าครับ",
+  "en": "Saving today might make you pay more later."
+ },
+ {
+  "id": 2,
+  "scene": "trend",
+  "face": "think",
+  "th": "ช่วงนี้คนระวังการใช้เงินมากขึ้น ซื้อแต่ของจำเป็น รอโปร หาที่ถูกกว่า แต่บางรายจ่าย ยิ่งตัด ยิ่งแพง",
+  "en": "People are spending more carefully now: essentials only, waiting for promos, hunting for cheaper. But some cuts cost more.",
+  "whoosh": true
+ },
+ {
+  "id": 3,
+  "scene": "car",
+  "face": "worry",
+  "th": "ลองดูสามเรื่องใกล้ตัว เรื่องแรก รถถึงรอบเช็กระยะ แต่เลื่อนไปเพราะอยากประหยัด ถ้าพังทีหลัง ค่าซ่อมอาจแพงกว่าค่าเช็กหลายเท่า",
+  "en": "Three examples. First: skipping your car's scheduled service to save money; if it breaks later, repairs may cost many times more.",
+  "whoosh": true,
+  "mood": "warn"
+ },
+ {
+  "id": 4,
+  "scene": "health",
+  "face": "worry",
+  "th": "เรื่องที่สอง เลื่อนตรวจสุขภาพที่จำเป็น อาจพลาดโอกาสเจอความผิดปกติตั้งแต่เนิ่นๆ",
+  "en": "Second: putting off a needed health check may mean missing a problem early.",
+  "whoosh": true
+ },
+ {
+  "id": 5,
+  "scene": "skill",
+  "face": "think",
+  "th": "เรื่องที่สาม ไม่ลงทุนกับทักษะใหม่ อาจพลาดโอกาสโตในงาน หรือเพิ่มรายได้",
+  "en": "Third: not investing in new skills may cost you career growth or extra income.",
+  "whoosh": true
+ },
+ {
+  "id": 6,
+  "scene": "opp",
+  "face": "think",
+  "th": "สิ่งที่เราเสียไปจากการเลือกอีกทาง เรียกว่าต้นทุนค่าเสียโอกาส ไม่ใช่แค่เงิน แต่รวมถึงเวลา สุขภาพ และโอกาสดีๆ ด้วย",
+  "en": "What you give up by choosing the other path is called opportunity cost: not just money, but time, health and good chances.",
+  "whoosh": true
+ },
+ {
+  "id": 7,
+  "scene": "gates",
+  "face": "smile",
+  "th": "ก่อนตัดรายจ่าย ลองให้มันผ่านด่านสามคำถามนี้ ด่านแรก ถ้าไม่จ่ายวันนี้ วันหน้าจะเสียเงิน เวลา หรือโอกาสมากกว่าไหม ด่านสอง มีทางที่ถูกกว่า แต่ได้ผลใกล้เคียงไหม เช่น ใช้สิทธิรักษาที่มีอยู่ หรือเรียนคอร์สออนไลน์ฟรี ด่านสาม ถ้าจ่ายแล้ว ยังเหลือพอสำหรับค่าใช้จ่ายจำเป็น หนี้ และเงินฉุกเฉินไหม ถ้าไม่พอ ค่อยๆ เก็บก่อน",
+  "en": "Before cutting a cost, put it through three gates: Will skipping it cost more money, time or opportunity later? Is there a cheaper option with similar results, like benefits you already have or free online courses? After paying, is there enough for essentials, debt and emergencies? If not, save up first.",
+  "whoosh": true
+ },
+ {
+  "id": 8,
+  "scene": "pots",
+  "face": "happy",
+  "th": "แล้วแบ่งเงินเป็นสี่กอง ใช้ชีวิต ป้องกันความเสี่ยง สร้างอนาคต และคุณภาพชีวิต ไม่ต้องเท่ากัน ช่วงเงินตึง ให้ดูแลของจำเป็น หนี้ และเงินสำรองก่อน",
+  "en": "Then split your money into four pots: living, protection, future and quality of life. They needn't be equal; when money is tight, cover essentials, debt and savings first.",
+  "whoosh": true,
+  "mood": "hope"
+ },
+ {
+  "id": 9,
+  "scene": "summary",
+  "face": "smile",
+  "th": "สรุปสั้นๆ ประหยัดให้ถูกจุด ถามสามคำถามก่อนตัด และแบ่งเงินสี่กอง",
+  "en": "In short: save in the right places, ask three questions before cutting, and split into four pots.",
+  "whoosh": true
+ },
+ {
+  "id": 10,
+  "scene": "ask",
+  "face": "wink",
+  "th": "แล้วคุณล่ะ เคยประหยัดผิดจุด จนต้องจ่ายแพงกว่าเดิมไหม คอมเมนต์บอกกันหน่อยครับ",
+  "en": "Have you ever saved in the wrong place and paid more later? Tell us in the comments.",
+  "whoosh": true
+ }
+]

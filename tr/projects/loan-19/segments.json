@@ -1,0 +1,14 @@
+[
+  {"id": 1, "scene": "hook", "th": "กู้แสนเดียว ดอกสิบเก้าเปอร์เซ็นต์เท่ากัน แต่คนหนึ่งเสียดอกสามหมื่นสอง อีกคนเสียห้าหมื่นเจ็ดครับ", "en": "Same 100,000 loan, same 19%, but one pays 32,000 in interest and the other 57,000."},
+  {"id": 2, "scene": "receipt_open", "whoosh": true, "th": "มาดูใบเสร็จทีละบรรทัดว่าเงินไปไหน", "en": "Let's read the receipt line by line."},
+  {"id": 3, "scene": "line1", "whoosh": true, "th": "บรรทัดแรก ถ้าเป็นดอกแบบลดต้นลดดอก ผ่อนสามปี งวดละราวสามพันหกร้อยหกสิบหกบาท", "en": "Line one: reducing-balance interest over 3 years is about 3,666 a month."},
+  {"id": 4, "scene": "line1_total", "th": "รวมจ่ายราวแสนสามหมื่นสองพัน เป็นดอกเบี้ยราวสามหมื่นสองพันบาท", "en": "You pay about 132,000 in total, about 32,000 of it interest."},
+  {"id": 5, "scene": "line2", "whoosh": true, "th": "บรรทัดที่สอง ยิ่งผ่อนนาน ยิ่งเสียเยอะ ผ่อนหนึ่งปี เสียดอกราวหนึ่งหมื่นหกร้อย แต่ผ่อนห้าปี งวดเบาลงเหลือสองพันหกร้อย แต่ดอกพุ่งเป็นห้าหมื่นห้าพันกว่า", "en": "Line two: the longer you pay, the more it costs. One year is about 10,600 interest; five years drops the payment to 2,600 but interest jumps past 55,000."},
+  {"id": 6, "scene": "line3", "whoosh": true, "th": "บรรทัดที่สาม ระวังคำว่าดอกคงที่ หรือแฟลตเรท สิบเก้าเปอร์เซ็นต์เท่ากัน แต่คิดจากเงินต้นเต็มแสนทุกปี", "en": "Line three: watch out for a flat rate. Same 19%, but charged on the full 100,000 every year."},
+  {"id": 7, "scene": "line3_total", "th": "สามปีเสียดอกห้าหมื่นเจ็ดพัน เทียบแล้วแพงเหมือนดอกจริงราวสามสิบสองเปอร์เซ็นต์", "en": "Three years costs 57,000 in interest, like a real rate of about 32%."},
+  {"id": 8, "scene": "line4", "whoosh": true, "mood": "hope", "th": "บรรทัดที่สี่ ถ้าโปะเพิ่มเดือนละพัน หนี้จบเร็วขึ้นเก้าเดือน ดอกลดลงเกือบเก้าพันบาท", "en": "Line four: pay 1,000 extra a month and you finish 9 months early, saving almost 9,000."},
+  {"id": 9, "scene": "before_sign", "whoosh": true, "th": "ก่อนเซ็น ถามให้ชัดว่าดอกแบบไหน ขอตารางผ่อน แล้วดูยอดรวมที่ต้องจ่าย ไม่ใช่ดูแค่ค่างวด", "en": "Before signing, ask which interest method, get the schedule, and look at the total, not just the monthly payment."},
+  {"id": 10, "scene": "cap", "th": "สินเชื่อส่วนบุคคลที่แบงก์ชาติกำกับ คิดดอกรวมค่าธรรมเนียมได้ไม่เกินยี่สิบห้าเปอร์เซ็นต์ต่อปี ถ้าเจอเกินนี้ หรือมีปัญหา โทรหนึ่งสองหนึ่งสาม", "en": "Regulated personal loans can't exceed 25% a year including fees. If it's higher or you have problems, call 1213."},
+  {"id": 11, "scene": "ask", "whoosh": true, "th": "แล้วคุณล่ะ เคยเช็กไหมว่าหนี้ของคุณเป็นดอกแบบไหน คอมเมนต์บอกกันหน่อยครับ", "en": "Have you checked which kind of interest your debt uses? Tell us in the comments."},
+  {"id": 12, "scene": "follow", "th": "กดติดตามไว้ มีเรื่องเงินใกล้ตัวแบบนี้มาเล่าอีกเรื่อยๆ ครับ", "en": "Follow for more everyday money stories."}
+]

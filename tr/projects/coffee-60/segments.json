@@ -1,0 +1,13 @@
+[
+  {"id": 1, "scene": "hook", "mood": "hope", "th": "กาแฟแก้วละหกสิบบาท ดูไม่เยอะ แต่ซื้อทุกวัน ปีหนึ่งหายไปสองหมื่นกว่าบาทครับ", "en": "A 60-baht coffee looks small, but buy one every day and over 20,000 baht is gone in a year."},
+  {"id": 2, "scene": "zoom", "whoosh": true, "th": "ลองซูมออกทีละขั้น จากหนึ่งแก้ว ไปจนถึงสิบปี", "en": "Let's zoom out step by step, from one cup to ten years."},
+  {"id": 3, "scene": "day", "whoosh": true, "th": "ขั้นแรก หนึ่งวัน หกสิบบาท แทบไม่รู้สึก จ่ายแป๊บเดียวก็ลืม", "en": "Step one: one day, 60 baht. You barely notice and forget it right away."},
+  {"id": 4, "scene": "month", "whoosh": true, "th": "ขั้นที่สอง หนึ่งเดือน สามสิบวัน เท่ากับหนึ่งพันแปดร้อยบาท เริ่มเป็นค่าใช้จ่ายประจำก้อนหนึ่งแล้ว", "en": "Step two: one month, 30 days, is 1,800 baht. That's already a regular expense."},
+  {"id": 5, "scene": "year", "whoosh": true, "th": "ขั้นที่สาม หนึ่งปี สามร้อยหกสิบห้าวัน เท่ากับสองหมื่นหนึ่งพันเก้าร้อยบาท ถ้าซื้อแค่วันทำงาน ก็ยังหมื่นห้าพันกว่าบาท", "en": "Step three: one year, 365 days, is 21,900 baht. Workdays only, still over 15,000."},
+  {"id": 6, "scene": "decade", "whoosh": true, "mood": "warn", "th": "ขั้นที่สี่ สิบปี สองแสนหนึ่งหมื่นเก้าพันบาท และนี่ยังไม่นับว่าราคากาแฟอาจขึ้นอีก", "en": "Step four: ten years, 219,000 baht, before coffee prices possibly rise."},
+  {"id": 7, "scene": "twist", "whoosh": true, "th": "แต่คลิปนี้ไม่ได้บอกให้เลิกกินกาแฟนะครับ ถ้ากาแฟทำให้วันของคุณดีขึ้น ก็จ่ายได้ ปัญหาจริงคือค่าใช้จ่ายเล็กๆ ที่จ่ายโดยไม่ได้คิด", "en": "This isn't telling you to quit coffee. If it makes your day better, it's fine. The real issue is small spending you don't think about."},
+  {"id": 8, "scene": "track", "whoosh": true, "th": "ลองแบบนี้ จดดูหนึ่งสัปดาห์ว่าจ่ายอะไรเล็กๆ บ้าง แล้วเลือกลดสักอย่าง เช่น ซื้อกาแฟจากเจ็ดวันเหลือห้าวัน", "en": "Try this: track small spending for one week, then cut one thing, like buying coffee five days instead of seven."},
+  {"id": 9, "scene": "save", "th": "แล้วโอนเงินที่ไม่ได้ใช้เข้าบัญชีออมทันที แค่สัปดาห์ละสองแก้ว ปีหนึ่งเก็บได้หกพันกว่าบาท", "en": "Move the unspent money to savings right away. Just two cups a week saves over 6,000 a year."},
+  {"id": 10, "scene": "ask", "whoosh": true, "th": "แล้วคุณล่ะ ค่าใช้จ่ายเล็กๆ ที่จ่ายทุกวันของคุณคืออะไร คอมเมนต์บอกกันหน่อยครับ", "en": "What's your small daily expense? Tell us in the comments."},
+  {"id": 11, "scene": "follow", "th": "กดติดตามไว้ มีเรื่องเงินใกล้ตัวแบบนี้มาเล่าอีกเรื่อยๆ ครับ", "en": "Follow for more everyday money stories."}
+]

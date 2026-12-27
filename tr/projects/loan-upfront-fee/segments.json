@@ -1,0 +1,17 @@
+[
+  {"id": 1, "scene": "hook", "th": "กู้เงินออนไลน์ ทำไมห้ามโอนเงินก่อน", "en": "Online loans: why you should never pay first."},
+  {"id": 2, "scene": "four_reasons", "whoosh": true, "th": "ทำไมถึงห้ามโอน จำสี่ข้อนี้ไว้ครับ", "en": "Why you should never pay first: remember these four points."},
+  {"id": 3, "scene": "s1_legal", "whoosh": true, "th": "ข้อหนึ่ง ที่ถูกกฎหมาย ไม่เรียกเงินก่อน ตำรวจย้ำว่าผู้ให้บริการที่ได้รับอนุญาต ไม่เรียกค่าธรรมเนียมล่วงหน้า", "en": "One: legal lenders don't ask for money first. Police say no licensed provider charges upfront fees."},
+  {"id": 4, "scene": "s1_names", "th": "จะเรียกว่าค่าประกัน ค่ามัดจำ หรือค่าเปิดวงเงิน ก็คือมุกเดียวกัน", "en": "Insurance, deposit or credit-line fee, it's the same trick."},
+  {"id": 5, "scene": "s2_nomoney", "whoosh": true, "th": "ข้อสอง เขาไม่ได้มีเงินให้กู้ตั้งแต่แรก รายได้ของแก๊งนี้คือค่าธรรมเนียมจากคนที่ร้อนเงิน", "en": "Two: they never had money to lend. The gang earns from fees paid by people desperate for cash."},
+  {"id": 6, "scene": "s2_block", "th": "พอโอนเสร็จ ก็บล็อกไลน์ หายเงียบ", "en": "Once you pay, they block you on LINE and vanish."},
+  {"id": 7, "scene": "s3_loop", "whoosh": true, "th": "ข้อสาม โอนครั้งแรกมักไม่จบ จะมีค่าอื่นตามมา เช่น บอกว่าเลขบัญชีผิด ต้องโอนค่าปลดล็อก หรือค่าแก้ข้อมูล", "en": "Three: the first payment is rarely the last. Wrong account number? Pay an unlock fee, or a fee to fix your details."},
+  {"id": 8, "scene": "s3_more", "th": "เราอยากได้เงินที่จ่ายไปคืน เลยยอมโอนเพิ่ม ยิ่งโอนยิ่งเสีย", "en": "You want your money back, so you pay more. The more you pay, the more you lose."},
+  {"id": 9, "scene": "s4_data", "whoosh": true, "th": "ข้อสี่ ข้อมูลที่ส่งไป ถูกเอาไปใช้ต่อ รูปบัตร เซลฟี่ถือบัตร เลขบัญชี อาจถูกเอาไปสวมรอยทำธุรกรรมในชื่อเรา", "en": "Four: what you send gets reused. ID photos, selfies with your ID and account numbers may be used to impersonate you."},
+  {"id": 10, "scene": "check_bot", "whoosh": true, "th": "ก่อนกู้ เอาชื่อบริษัทไปค้นในเว็บแบงก์ชาติ ไม่เจอชื่อ อย่ากู้", "en": "Before borrowing, search the company on the Bank of Thailand site. Not listed? Don't borrow."},
+  {"id": 11, "scene": "stop_pay", "th": "ถ้าโอนไปแล้ว หยุดโอนเพิ่มทันที เก็บสลิปกับแชต", "en": "Already paid? Stop paying now and keep your slips and chats."},
+  {"id": 12, "scene": "hotline", "th": "แล้วแจ้งสายด่วนหนึ่งสี่สี่หนึ่งให้เร็วที่สุด", "en": "Then call the 1441 hotline as fast as you can."},
+  {"id": 13, "scene": "new_card", "th": "ถ้าส่งรูปบัตรไปแล้ว ไปทำบัตรใหม่ได้เลยครับ", "en": "If you sent an ID photo, get a new ID card."},
+  {"id": 14, "scene": "question", "whoosh": true, "th": "แล้วคุณล่ะ เคยโดนเรียกค่าอะไรก่อนได้เงินกู้บ้าง คอมเมนต์บอกกันหน่อยครับ", "en": "Have you ever been asked to pay a fee before getting a loan? Tell us in the comments."},
+  {"id": 15, "scene": "follow", "th": "กดติดตามไว้ มีเรื่องรู้ทันโจรแบบนี้มาเล่าให้ฟังอีกเรื่อยๆ ครับ", "en": "Follow for more ways to stay ahead of scammers."}
+]

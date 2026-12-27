@@ -1,0 +1,16 @@
+[
+  {"id": 1, "scene": "hook", "th": "หมายศาลจริงดูยังไง", "en": "How do you tell a real court summons?"},
+  {"id": 2, "scene": "two", "whoosh": true, "th": "มีหมายศาลสองใบ ใบหนึ่งจริง อีกใบปลอม มาจับผิดกันทีละจุดครับ", "en": "Two summonses: one real, one fake. Let's spot the differences."},
+  {"id": 3, "scene": "who", "whoosh": true, "th": "หมายจริง ศาลให้เจ้าพนักงานศาลเป็นคนส่ง หรือส่งทางไปรษณีย์ลงทะเบียนตอบรับ", "en": "A real one is delivered by a court officer, or by registered mail with receipt."},
+  {"id": 4, "scene": "when", "th": "กฎหมายกำหนดให้ส่งตอนกลางวัน ที่บ้านหรือที่ทำงานของเรา", "en": "The law says it's served in daytime, at your home or workplace."},
+  {"id": 5, "scene": "fake_line", "th": "หมายปลอม มักเด้งมาในไลน์ อีเมล หรือเอสเอ็มเอส แนบรูปหมายพร้อมตราครุฑมาให้ดู", "en": "A fake one usually pops up on LINE, email or SMS, with a photo of a summons and a Garuda seal."},
+  {"id": 6, "scene": "real_parts", "whoosh": true, "th": "หมายจริงบอกชื่อศาล เลขคดี และวันที่ต้องไปศาล", "en": "A real summons shows the court name, case number and the date you must appear."},
+  {"id": 7, "scene": "fake_threat", "th": "หมายปลอมจะขู่ว่าบัญชีเราพัวพันการฟอกเงิน แล้วให้โอนเงินไปตรวจสอบ หรือพิสูจน์ความบริสุทธิ์", "en": "A fake one says your account is linked to money laundering, and asks you to transfer money to be checked or to prove your innocence."},
+  {"id": 8, "scene": "victim", "th": "มีเหยื่อที่โอนไปแล้วสองแสนบาท เข้าบัญชีม้าของแก๊งคอลเซ็นเตอร์ ศาลไม่มีขั้นตอนให้โอนเงินแบบนี้ครับ", "en": "One victim sent 200,000 baht to a call-centre gang's mule account. Courts have no such step."},
+  {"id": 9, "scene": "check", "whoosh": true, "mood": "hope", "th": "อย่าโทรเบอร์ที่อยู่บนหมาย ให้หาเบอร์ศาลจากเว็บไซต์ศาลยุติธรรมแล้วโทรถามเอง", "en": "Don't call the number on the paper. Find the court's number on the Court of Justice website and call yourself."},
+  {"id": 10, "scene": "online", "th": "หรือเช็กสถานะคดีของตัวเองผ่านระบบออนไลน์ของศาล ที่ไม่ต้องเดินทางไปศาล", "en": "Or check your case status on the court's online system, without going to court."},
+  {"id": 11, "scene": "fake_do", "whoosh": true, "th": "ถ้าเป็นหมายปลอม อย่ากดลิงก์ อย่าโอน แจ้งสายด่วนหนึ่งสี่สี่หนึ่ง", "en": "If it's fake, don't tap links or transfer. Call the 1441 hotline."},
+  {"id": 12, "scene": "real_do", "th": "แต่ถ้าเป็นหมายจริง ห้ามเพิกเฉย เพราะไม่ไปศาล อาจแพ้คดีโดยไม่ได้สู้เลยครับ", "en": "If it's real, don't ignore it. Skip court and you may lose without a fight."},
+  {"id": 13, "scene": "question", "whoosh": true, "th": "แล้วคุณล่ะ เคยได้หมายศาลปลอมทางไลน์ไหม คอมเมนต์บอกกันหน่อยครับ", "en": "Have you ever received a fake summons on LINE? Tell us in the comments."},
+  {"id": 14, "scene": "follow", "th": "กดติดตามไว้ มีเรื่องรู้ทันโจรแบบนี้มาเล่าให้ฟังอีกเรื่อยๆ ครับ", "en": "Follow for more ways to stay ahead of scammers."}
+]

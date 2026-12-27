@@ -1,0 +1,16 @@
+[
+  {"id": 1, "scene": "hook", "th": "สมัครสินเชื่อบ่อย ทำให้กู้ไม่ผ่านจริงไหม", "en": "Does applying for loans often get you rejected?"},
+  {"id": 2, "scene": "seat", "whoosh": true, "th": "ลองสลับมานั่งฝั่งเจ้าหน้าที่ธนาคารดูครับ", "en": "Let's sit on the bank officer's side."},
+  {"id": 3, "scene": "two_forms", "th": "วันนี้มีใบสมัครสองใบ รายได้เท่ากัน เดือนละสองหมื่นห้า", "en": "Two applications today, same income: 25,000 a month."},
+  {"id": 4, "scene": "form_a", "th": "คนแรก เดือนนี้ยื่นกู้ไปแล้วห้าที่", "en": "Applicant A has applied at five places this month."},
+  {"id": 5, "scene": "form_b", "th": "คนที่สอง ไม่ได้ยื่นกู้ที่ไหนเลยทั้งปี", "en": "Applicant B hasn't applied anywhere all year."},
+  {"id": 6, "scene": "bureau", "whoosh": true, "th": "พอธนาคารเปิดดูเครดิตบูโร จะเห็นว่าคนแรกยื่นกู้ถี่มาก เครดิตบูโรบอกเลยว่า ความถี่ในการสมัครสินเชื่อใหม่ เป็นหนึ่งในปัจจัยที่ใช้คิดเครดิตสกอร์", "en": "The credit bureau report shows A applying a lot, and the bureau says how often you apply is one factor in your credit score."},
+  {"id": 7, "scene": "hungry", "th": "ยื่นหลายที่ในเวลาสั้นๆ ก็ดูเหมือนกำลังร้อนเงิน คำตอบคือ จริงครับ สมัครบ่อยมีผล", "en": "Many applications in a short time look like you're desperate for cash. So yes, it matters."},
+  {"id": 8, "scene": "twist", "whoosh": true, "th": "แต่เดี๋ยวก่อน ถ้าคนที่สอง เคยจ่ายบัตรช้า และรูดจนเต็มวงเงินล่ะ", "en": "But wait. What if B has paid cards late and maxed out the limit?"},
+  {"id": 9, "scene": "factors", "th": "ยอดค้างชำระ กับการใช้วงเงินเทียบกับวงเงินที่มี ก็อยู่ในปัจจัยเดียวกัน แปลว่าการสมัครบ่อย ไม่ใช่เหตุผลเดียวที่ทำให้กู้ไม่ผ่าน", "en": "Overdue amounts and how much of your limit you use are factors too. Applying often isn't the only reason for rejection."},
+  {"id": 10, "scene": "rate", "whoosh": true, "th": "และคะแนนนี้ไม่ได้ตัดสินแค่ผ่านหรือไม่ผ่าน บางธนาคารเอาไปคิดดอกเบี้ยด้วย คะแนนดีสุดเริ่มที่สิบสามจุดเก้าเก้าเปอร์เซ็นต์ คะแนนต่ำสุดสูงถึงยี่สิบห้าเปอร์เซ็นต์", "en": "The score also sets interest at some banks: from 13.99% for the best scores up to 25% for the lowest."},
+  {"id": 11, "scene": "stop", "whoosh": true, "th": "ถ้ากู้ไม่ผ่าน อย่ารีบยื่นที่ใหม่ทันที ถามสาเหตุก่อน", "en": "Rejected? Don't rush to apply elsewhere. Ask why first."},
+  {"id": 12, "scene": "todo", "th": "เช็กเครดิตบูโรของตัวเองปีละครั้ง จ่ายให้ตรงเวลา และอย่ารูดจนเต็มวงเงินครับ", "en": "Check your credit report once a year, pay on time, and don't max out your cards."},
+  {"id": 13, "scene": "question", "whoosh": true, "th": "แล้วถ้าคุณเป็นเจ้าหน้าที่ จะให้คนแรกหรือคนที่สองผ่าน คอมเมนต์บอกกันหน่อยครับ", "en": "If you were the officer, would you approve A or B? Tell us in the comments."},
+  {"id": 14, "scene": "follow", "th": "กดติดตามไว้ มีเรื่องเงินใกล้ตัวแบบนี้มาเล่าให้ฟังอีกเรื่อยๆ ครับ", "en": "Follow for more everyday money tips."}
+]

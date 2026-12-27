@@ -1,0 +1,17 @@
+[
+  {"id": 1, "scene": "hook", "th": "เครดิตบูโรคืออะไร คนวัยทำงานไทยสี่สิบเปอร์เซ็นต์ ยังไม่มีประวัติในนั้นเลย", "en": "What is the credit bureau? 40% of working-age Thais have no record in it."},
+  {"id": 2, "scene": "five_q", "whoosh": true, "th": "ห้าคำถามที่คนสงสัยที่สุด ตอบให้จบในคลิปเดียวครับ", "en": "Five most common questions, answered in one clip."},
+  {"id": 3, "scene": "q1", "whoosh": true, "th": "เครดิตบูโร คือบริษัทข้อมูลเครดิตแห่งชาติ", "en": "The credit bureau is the National Credit Bureau."},
+  {"id": 4, "scene": "a1", "th": "เก็บประวัติว่าเรากู้อะไร กู้กับใคร และจ่ายตรงเวลาไหม เหมือนสมุดพกเรื่องเงินของเรา", "en": "It records what you borrowed, from whom, and whether you paid on time, like a money report card."},
+  {"id": 5, "scene": "q2", "whoosh": true, "th": "เครดิตบูโรเป็นคนตัดสินว่ากู้ผ่านไหม ไม่ใช่ครับ ธนาคารเป็นคนตัดสิน เครดิตบูโรแค่ส่งข้อมูลให้ดู", "en": "Does the bureau decide approval? No. The bank decides. The bureau only provides the data."},
+  {"id": 6, "scene": "a2", "th": "แต่ข้อมูลนี้สำคัญมาก คนที่ยื่นกู้บ้านกว่าเจ็ดสิบเจ็ดเปอร์เซ็นต์ มีประวัติในเครดิตบูโรมาก่อนแล้ว", "en": "But it matters. Over 77% of home loan applicants already had a credit bureau record."},
+  {"id": 7, "scene": "q3", "whoosh": true, "th": "ไม่เคยกู้เลย ดีกว่าไหม ไม่เสมอไปครับ", "en": "Is never borrowing better? Not always."},
+  {"id": 8, "scene": "a3", "th": "ถ้าไม่มีประวัติ ธนาคารก็ไม่รู้ว่าเราจ่ายหนี้ดีแค่ไหน วันที่อยากกู้บ้านหรือรถ อาจกู้ยากกว่าคนที่มีประวัติดี", "en": "With no record, the bank can't see how well you pay. A home or car loan may be harder than for someone with a good record."},
+  {"id": 9, "scene": "q4", "whoosh": true, "th": "คะแนนเครดิตคิดจากอะไร", "en": "What is the credit score based on?"},
+  {"id": 10, "scene": "a4", "th": "คิดจากห้าเรื่อง จ่ายตรงเวลาไหม ใช้วงเงินเยอะไหม มีประวัติมานานแค่ไหน มีสินเชื่อกี่แบบ และสมัครใหม่ถี่ไหม คะแนนสูงสุดคือเกรดเอเอ เจ็ดร้อยห้าสิบสามถึงเก้าร้อยคะแนน", "en": "Five things: paying on time, credit used, history length, credit mix and new applications. The top grade AA is 753 to 900."},
+  {"id": 11, "scene": "q5", "whoosh": true, "th": "ประวัติเสียแล้ว ทำยังไง", "en": "Bad record already? What now?"},
+  {"id": 12, "scene": "a5", "th": "เริ่มจากจ่ายให้ตรงเวลาต่อเนื่อง ประวัติใหม่ที่ดีจะค่อยๆ ช่วยคะแนน", "en": "Start paying on time, consistently. A new good record slowly lifts your score."},
+  {"id": 13, "scene": "a5_help", "th": "ถ้ามีหนี้เสียไม่เกินแสนบาท รัฐกับแบงก์ชาติเคยเปิดโครงการให้ปิดหนี้ได้ไวขึ้น ลองโทรถามแบงก์ชาติที่หนึ่งสองหนึ่งสามครับ", "en": "With bad debt under 100,000 baht, the government and BOT have run a program to close debts faster. Ask the BOT at 1213."},
+  {"id": 14, "scene": "question", "whoosh": true, "th": "แล้วคุณล่ะ เคยเช็กเครดิตบูโรของตัวเองหรือยัง คอมเมนต์บอกกันหน่อยครับ", "en": "Have you ever checked your own credit report? Tell us in the comments."},
+  {"id": 15, "scene": "follow", "th": "กดติดตามไว้ มีเรื่องเงินใกล้ตัวแบบนี้มาเล่าให้ฟังอีกเรื่อยๆ ครับ", "en": "Follow for more everyday money tips."}
+]

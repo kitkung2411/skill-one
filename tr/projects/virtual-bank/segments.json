@@ -1,0 +1,16 @@
+[
+  {"id": 1, "scene": "hook", "th": "ธนาคารที่ไม่มีสาขาสักแห่ง เปิดในไทยแล้ว เวอร์ชวลแบงก์คืออะไร ต่างจากธนาคารปกติยังไง", "en": "A bank with no branches has opened in Thailand. What is a virtual bank, and how is it different?"},
+  {"id": 2, "scene": "define", "whoosh": true, "th": "เวอร์ชวลแบงก์ คือธนาคารพาณิชย์ที่ไม่มีสาขา ทำทุกอย่างผ่านแอป", "en": "A virtual bank is a commercial bank with no branches. Everything happens in the app."},
+  {"id": 3, "scene": "players", "th": "แบงก์ชาติอนุมัติสามกลุ่ม เจ้าแรกคือคลิกซ์ ของกรุงไทย เอไอเอส และโออาร์ เปิดเมื่อสิบเก้ามิถุนายนปีนี้", "en": "The BOT approved three groups. First is CLICX from Krungthai, AIS and OR, opened 19 June."},
+  {"id": 4, "scene": "ring", "whoosh": true, "th": "มาดูกันสี่ยกครับ", "en": "Let's go four rounds."},
+  {"id": 5, "scene": "r1", "whoosh": true, "th": "ยกที่หนึ่ง สาขา ธนาคารปกติมีสาขาให้ไปถามได้ เวอร์ชวลแบงก์ไม่มีสาขาเลย ทุกอย่างทำในแอป", "en": "Round one, branches. Regular banks have branches to ask at. Virtual banks have none; it's all in the app."},
+  {"id": 6, "scene": "r1_result", "th": "ยกนี้ใครชนะ อยู่ที่คุณถนัดแบบไหน", "en": "Who wins? It depends on what suits you."},
+  {"id": 7, "scene": "r2", "whoosh": true, "th": "ยกที่สอง เงินปลอดภัยไหม ยกนี้เสมอครับ อยู่ใต้แบงก์ชาติเหมือนกัน และเงินฝากคุ้มครองสูงสุดหนึ่งล้านบาทต่อคนต่อธนาคาร", "en": "Round two, safety. A draw: both are under the BOT, and deposits are protected up to 1 million baht per person per bank."},
+  {"id": 8, "scene": "r3", "whoosh": true, "th": "ยกที่สาม กู้เงิน ธนาคารปกติมักขอสลิปเงินเดือน เวอร์ชวลแบงก์ตั้งใจช่วยคนที่ไม่มีสลิป เช่น ฟรีแลนซ์และอาชีพอิสระ", "en": "Round three, loans. Regular banks usually want a payslip. Virtual banks aim to help people without one, like freelancers."},
+  {"id": 9, "scene": "r3_data", "th": "โดยใช้ข้อมูลอื่นมาช่วยประเมิน อย่างข้อมูลการใช้มือถือและการจ่ายเงิน", "en": "They use other data to assess you, like phone usage and payments."},
+  {"id": 10, "scene": "r4", "whoosh": true, "th": "ยกที่สี่ ดอกเงินฝาก ออมทรัพย์ทั่วไปราวศูนย์จุดสองห้าเปอร์เซ็นต์ ส่วนคลิกซ์เคยมีโปรสูงสุดสี่เปอร์เซ็นต์ต่อปี แต่มีเงื่อนไข", "en": "Round four, deposit rates. Regular savings pay about 0.25%. CLICX ran a promo up to 4% a year, with conditions."},
+  {"id": 11, "scene": "warn", "whoosh": true, "mood": "warn", "th": "และระวังกระแสสายบิด หลังระบบเอไอของคลิกซ์ปล่อยกู้ผิดพลาด มีคนชวนกันกู้แล้วไม่จ่าย", "en": "And beware the default trend. After CLICX's AI approved loans by mistake, people urged each other to borrow and not repay."},
+  {"id": 12, "scene": "warn_law", "mood": "warn", "th": "เวอร์ชวลแบงก์เป็นธนาคารถูกกฎหมาย สัญญากู้มีผลเต็มที่ ไม่จ่ายติดเครดิตบูโร และถูกฟ้องได้เหมือนธนาคารปกติ", "en": "Virtual banks are legal banks. Loan contracts are binding. Default goes on your credit record and you can be sued."},
+  {"id": 13, "scene": "question", "whoosh": true, "th": "แล้วคุณล่ะ จะลองเปิดบัญชีเวอร์ชวลแบงก์ไหม คอมเมนต์บอกกันหน่อยครับ", "en": "Would you open a virtual bank account? Tell us in the comments."},
+  {"id": 14, "scene": "follow", "th": "กดติดตามไว้ มีเรื่องเงินใกล้ตัวแบบนี้มาเล่าให้ฟังอีกเรื่อยๆ ครับ", "en": "Follow for more everyday money tips."}
+]

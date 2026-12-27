@@ -1,0 +1,16 @@
+[
+  {"id": 1, "scene": "hook", "th": "แค่เซ็นค้ำให้เพื่อน วันหนึ่งคนที่โดนฟ้อง อาจเป็นเราเองครับ", "en": "Just sign as a guarantor for a friend, and one day the one being sued could be you."},
+  {"id": 2, "scene": "intro", "whoosh": true, "th": "ลองดูว่าลายเซ็นเดียว ล้มต่อกันไปได้ไกลแค่ไหน สมมติเพื่อนกู้ซื้อรถห้าแสน แล้วขอให้เราเซ็นค้ำ", "en": "Let's see how far one signature can topple. Say a friend borrows 500,000 for a car and asks you to guarantee it."},
+  {"id": 3, "scene": "d1", "whoosh": true, "th": "ตัวแรกล้ม เพื่อนผิดนัด เจ้าหนี้ต้องส่งหนังสือแจ้งเราภายในหกสิบวัน", "en": "First domino: your friend defaults. The lender must notify you in writing within 60 days."},
+  {"id": 4, "scene": "d1_late", "th": "ถ้าแจ้งช้า ดอกเบี้ยกับค่าปรับหลังจากนั้นเราไม่ต้องจ่าย แต่เงินต้นยังต้องรับ", "en": "If they're late, you don't pay interest and penalties after that, but you still owe the principal."},
+  {"id": 5, "scene": "d2", "whoosh": true, "th": "ตัวที่สองล้ม เจ้าหนี้มาทวงเรา เราขอให้ไปทวงเพื่อนก่อนได้", "en": "Second domino: the lender comes to you. You can ask them to go after your friend first."},
+  {"id": 6, "scene": "d2_law", "th": "เพราะกฎหมายใหม่ห้ามให้คนค้ำรับผิดเหมือนลูกหนี้ร่วม ยกเว้นเพื่อนล้มละลาย หรือหาตัวไม่เจอ", "en": "The new law bans making guarantors liable like joint debtors, unless your friend is bankrupt or can't be found."},
+  {"id": 7, "scene": "d3", "whoosh": true, "th": "ตัวที่สามล้ม ไม่มีใครจ่าย เจ้าหนี้ฟ้องเราได้ ศาลสั่งแล้วยังไม่จ่าย ก็ยึดทรัพย์ หรืออายัดเงินเดือนส่วนที่เกินสองหมื่นได้", "en": "Third domino: no one pays, so they can sue you. Ignore the judgment and they can seize assets or salary above 20,000."},
+  {"id": 8, "scene": "d3_cap", "th": "แต่ไม่เกินวงเงินที่เขียนในสัญญา", "en": "But never more than the limit written in the contract."},
+  {"id": 9, "scene": "d4", "whoosh": true, "th": "ตัวที่สี่ล้ม เราจ่ายแทนแล้ว ไล่เบี้ยเอาคืนจากเพื่อนได้ แต่ต้องตามเอง ฟ้องเอง ถ้าเพื่อนไม่มีเงินตั้งแต่แรก ก็อาจตามคืนยาก", "en": "Fourth domino: you paid, and you can claim it back from your friend, but you chase and sue yourself. If they were broke, it's hard."},
+  {"id": 10, "scene": "good_news", "whoosh": true, "mood": "hope", "th": "ข่าวดีคือ ถ้าเจ้าหนี้ยืดเวลาผ่อนให้เพื่อน โดยเราไม่ได้ตกลงด้วย เราหลุดจากการค้ำ มีคดีพักหนี้ช่วงโควิดโดยไม่ถามคนค้ำ ศาลฎีกาให้คนค้ำไม่ต้องรับผิด", "en": "Good news: if the lender extends your friend's term without your consent, you're released. In a COVID payment-holiday case, the Supreme Court cleared the guarantor."},
+  {"id": 11, "scene": "before_sign", "whoosh": true, "th": "ก่อนเซ็น อ่านให้ชัดว่าค้ำหนี้อะไร วงเงินสูงสุดเท่าไหร่ ถามตัวเองว่าถ้าต้องจ่ายแทนทั้งก้อนไหวไหม ไม่ไหวอย่าเซ็น", "en": "Before signing, read which debt it covers and the maximum. Could you pay all of it? If not, don't sign."},
+  {"id": 12, "scene": "hotline", "th": "มีปัญหากับสถาบันการเงิน โทรแบงก์ชาติ หนึ่งสองหนึ่งสาม", "en": "Problems with a financial institution? Call the Bank of Thailand at 1213."},
+  {"id": 13, "scene": "ask", "whoosh": true, "th": "แล้วคุณล่ะ เคยค้ำให้ใครไหม คอมเมนต์บอกกันหน่อยครับ", "en": "How about you? Ever guaranteed for someone? Tell us in the comments."},
+  {"id": 14, "scene": "follow", "th": "กดติดตามไว้ มีเรื่องเงินใกล้ตัวแบบนี้มาเล่าอีกเรื่อยๆ ครับ", "en": "Follow for more everyday money stories."}
+]

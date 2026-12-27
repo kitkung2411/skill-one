@@ -1,0 +1,17 @@
+[
+  {"id": 1, "scene": "hook", "th": "บัญชีม้าคืออะไร", "en": "What is a mule account?"},
+  {"id": 2, "scene": "four_points", "whoosh": true, "th": "จำสี่ข้อนี้ไว้ครับ", "en": "Remember these four points."},
+  {"id": 3, "scene": "s1_what", "whoosh": true, "th": "ข้อหนึ่ง บัญชีม้า คือบัญชีที่ชื่อเป็นของเรา แต่คนอื่นเอาไปใช้", "en": "One: a mule account is in your name, but someone else uses it."},
+  {"id": 4, "scene": "s1_flow", "th": "แก๊งมิจฉาชีพใช้รับเงินที่โกงมาจากเหยื่อ แล้วโอนต่อไปเรื่อยๆ", "en": "Scammers use it to receive money stolen from victims, then pass it on again and again."},
+  {"id": 5, "scene": "s1_trace", "th": "ตำรวจตามเงินมาเจอชื่อเรา แต่ไม่เจอตัวแก๊ง", "en": "Police follow the money to your name, not to the gang."},
+  {"id": 6, "scene": "s2_ways", "whoosh": true, "th": "ข้อสอง แก๊งหาบัญชีม้าได้หลายทาง จ้างเช่าหรือซื้อบัญชีตรงๆ หลอกว่าเป็นงาน แล้วให้เปิดบัญชีหลายธนาคาร", "en": "Two: gangs get mule accounts many ways: renting or buying them, or fake jobs that make you open accounts at several banks,"},
+  {"id": 7, "scene": "s2_director", "th": "หรือจ้างให้เป็นกรรมการบริษัท มีคดีที่เสนอให้ถึงสามหมื่นบาท", "en": "or paying you to be a company director. One case offered up to 30,000 baht."},
+  {"id": 8, "scene": "s3_law", "whoosh": true, "th": "ข้อสาม เจ้าของบัญชีโดนก่อน การเปิดบัญชีหรือยอมให้คนอื่นใช้บัญชีเพื่อทำผิด มีโทษจำคุกสูงสุดสามปี ปรับสูงสุดสามแสนบาท", "en": "Three: the owner is hit first. Opening or letting others use your account for crime means up to 3 years in jail and a 300,000 baht fine."},
+  {"id": 9, "scene": "s4_victim", "whoosh": true, "th": "ข้อสี่ ถึงจะถูกหลอกมา ก็ยังลำบาก", "en": "Four: even if you were tricked, it's still hard."},
+  {"id": 10, "scene": "s4_case", "th": "มีผู้เสียหายที่ถูกหลอกให้เปิดบัญชี ไม่เคยได้เงินสักบาท แต่ชื่อไปผูกกับความเสียหายหลายล้าน ต้องไปพิสูจน์ตัวเองในชั้นศาล", "en": "One victim tricked into opening accounts never got a baht, yet was linked to millions in losses and had to prove it in court."},
+  {"id": 11, "scene": "dont_lend", "whoosh": true, "th": "อย่าให้ใครยืมบัญชี บัตรเอทีเอ็ม หรือรหัสแอปธนาคาร", "en": "Never lend anyone your account, ATM card or banking app password."},
+  {"id": 12, "scene": "job_warning", "th": "งานไหนให้เปิดบัญชีก่อนเริ่มงาน คือสัญญาณอันตราย", "en": "A job that asks you to open an account first is a red flag."},
+  {"id": 13, "scene": "report", "th": "ถ้าเคยให้ไปแล้ว รีบแจ้งธนาคารปิดบัญชี แล้วแจ้งสายด่วนหนึ่งสี่สี่หนึ่ง หรือแจ้งความทันทีครับ", "en": "Already handed it over? Ask your bank to close it, then call 1441 or file a police report now."},
+  {"id": 14, "scene": "question", "whoosh": true, "th": "แล้วคุณล่ะ เคยเจอคนมาขอเช่าบัญชีไหม คอมเมนต์บอกกันหน่อยครับ", "en": "Has anyone ever asked to rent your account? Tell us in the comments."},
+  {"id": 15, "scene": "follow", "th": "กดติดตามไว้ มีเรื่องรู้ทันโจรแบบนี้มาเล่าให้ฟังอีกเรื่อยๆ ครับ", "en": "Follow for more ways to stay ahead of scammers."}
+]
