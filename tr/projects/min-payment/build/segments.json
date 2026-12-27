@@ -1,0 +1,83 @@
+[
+ {
+  "id": 1,
+  "scene": "hook",
+  "face": "shock",
+  "th": "หนี้บัตรห้าหมื่น จ่ายแค่ขั้นต่ำ ใช้เกือบสี่ปีถึงจะหมด แต่ถ้าจ่ายเท่าเดิมทุกเดือน จบได้ในปีกว่าครับ",
+  "en": "A 50,000 card debt on minimum payments takes almost four years; paying the same amount each month clears it in just over a year."
+ },
+ {
+  "id": 2,
+  "scene": "race",
+  "face": "smile",
+  "th": "ลองให้สองคน หนี้ห้าหมื่นเท่ากัน วิ่งแข่งกันไปถึงเส้นชัยหนี้หมด",
+  "en": "Two people, same 50,000 debt, race to the debt-free finish line.",
+  "whoosh": true
+ },
+ {
+  "id": 3,
+  "scene": "rules",
+  "face": "think",
+  "th": "กติกาก่อน ตอนนี้บัตรเครดิต แบงก์ชาติให้จ่ายขั้นต่ำไม่น้อยกว่าแปดเปอร์เซ็นต์ของยอดค้าง ไปจนถึงสิ้นปีสองห้าเจ็ดหนึ่ง และดอกไม่เกินสิบหกเปอร์เซ็นต์ต่อปี",
+  "en": "The rules: the minimum is at least 8% of the balance until end-2028, and interest is capped at 16% a year.",
+  "whoosh": true
+ },
+ {
+  "id": 4,
+  "scene": "month1",
+  "face": "happy",
+  "th": "เดือนแรก ทั้งสองคนจ่ายราวสี่พัน เป็นดอกแค่หกร้อยกว่าบาท ที่เหลือไปตัดต้น ดูดีมาก",
+  "en": "Month one, both pay about 4,000; only about 600 is interest, the rest cuts the principal.",
+  "whoosh": true
+ },
+ {
+  "id": 5,
+  "scene": "trap",
+  "face": "worry",
+  "th": "แต่กับดักอยู่ตรงนี้ ขั้นต่ำคิดจากยอดที่เหลือ ยิ่งหนี้ลด ค่างวดก็ลด คนที่จ่ายแค่ขั้นต่ำ พอถึงปีที่สอง ค่างวดเหลือไม่ถึงสองพัน หนี้เลยลดช้าลงเรื่อยๆ สุดท้ายใช้สี่สิบสี่เดือน เสียดอกราวเก้าพันสอง",
+  "en": "The trap: the minimum is based on what's left, so it keeps shrinking. By year two it's under 2,000, so it takes 44 months and about 9,200 in interest.",
+  "whoosh": true
+ },
+ {
+  "id": 6,
+  "scene": "rabbit",
+  "face": "happy",
+  "th": "ส่วนอีกคน จ่ายสี่พันเท่าเดิมทุกเดือน จบในสิบสี่เดือน เสียดอกราวห้าพัน เร็วกว่าเกือบสองปีครึ่ง ประหยัดดอกสี่พันกว่าบาท",
+  "en": "The other pays 4,000 every month: done in 14 months, about 5,000 interest, almost 2.5 years sooner.",
+  "whoosh": true
+ },
+ {
+  "id": 7,
+  "scene": "swipe",
+  "face": "shock",
+  "th": "และถ้าระหว่างนั้นยังรูดเพิ่ม จ่ายขั้นต่ำไปเท่าไหร่ ก็อาจไม่มีวันถึงเส้นชัย",
+  "en": "Keep swiping meanwhile and you may never reach the finish line.",
+  "whoosh": true,
+  "mood": "warn"
+ },
+ {
+  "id": 8,
+  "scene": "fix",
+  "face": "happy",
+  "th": "ทางออกคือ ล็อกยอดจ่ายให้เท่าเดิมทุกเดือน ตั้งตัดบัญชีเป็นจำนวนคงที่ หยุดรูดเพิ่มจนกว่าหนี้หมด และถ้าจ่ายขั้นต่ำมานานแล้ว ลองคุยกับธนาคาร ขอเปลี่ยนเป็นสินเชื่อผ่อนรายเดือนที่ดอกต่ำกว่า",
+  "en": "Fix it: lock a fixed monthly payment with auto-debit, stop swiping until it's paid off, and if you've paid minimums for long, ask your bank about a lower-rate installment loan.",
+  "whoosh": true,
+  "mood": "hope"
+ },
+ {
+  "id": 9,
+  "scene": "summary",
+  "face": "smile",
+  "th": "สรุปสั้นๆ ขั้นต่ำลดลงทุกเดือน หนี้จึงลากยาว จ่ายเท่าเดิมทุกเดือน จบเร็วกว่า และเสียดอกน้อยกว่า",
+  "en": "In short: the minimum shrinks every month so the debt drags on; a fixed payment finishes faster and costs less.",
+  "whoosh": true
+ },
+ {
+  "id": 10,
+  "scene": "ask",
+  "face": "wink",
+  "th": "แล้วคุณล่ะ ตอนนี้จ่ายบัตรแบบขั้นต่ำ หรือจ่ายเต็ม คอมเมนต์บอกกันหน่อยครับ",
+  "en": "Do you pay the minimum or in full? Tell us in the comments.",
+  "whoosh": true
+ }
+]

@@ -1,0 +1,17 @@
+[
+  {"id": 1, "scene": "hook", "th": "เงินกู้นอกระบบ อันตรายยังไง", "en": "Informal loans: how dangerous are they?"},
+  {"id": 2, "scene": "game", "whoosh": true, "th": "มาเล่นจริงหรือมั่วกันครับ ลองเดาในใจก่อนเฉลย", "en": "Let's play true or false. Guess before the answer."},
+  {"id": 3, "scene": "q1", "whoosh": true, "th": "กู้นอกระบบดีตรงที่ง่าย ไม่ต้องใช้เอกสาร จริงหรือมั่ว", "en": "Informal loans are easy, no paperwork. True or false?"},
+  {"id": 4, "scene": "a1", "th": "จริงครับ แต่ความง่ายนี่แหละที่แพงที่สุด มีเครือข่ายที่ตำรวจไซเบอร์จับได้ที่พิษณุโลก คิดดอกเบี้ยวันละยี่สิบเปอร์เซ็นต์", "en": "True, but that ease costs the most. A network busted in Phitsanulok charged 20% interest per day."},
+  {"id": 5, "scene": "a1_math", "th": "กู้หนึ่งหมื่น ดอกวันละสองพัน ไม่ถึงอาทิตย์ ดอกก็แซงเงินต้นแล้ว", "en": "Borrow 10,000 and pay 2,000 a day. In under a week, interest beats the principal."},
+  {"id": 6, "scene": "q2", "whoosh": true, "th": "ส่งดอกตรงเวลาทุกวัน เดี๋ยวหนี้ก็หมด จริงหรือมั่ว", "en": "Pay interest on time every day and the debt goes away. True or false?"},
+  {"id": 7, "scene": "a2", "th": "มั่วครับ ถ้าจ่ายแต่ดอก เงินต้นไม่ลดเลยสักบาท ที่เขาเรียกว่าดอกลอย", "en": "False. Paying only interest never reduces the principal. That's floating interest."},
+  {"id": 8, "scene": "a2_loop", "th": "หลายคนต้องไปกู้เจ้าใหม่มาโปะเจ้าเก่า หนี้เลยงอกเป็นหลายเจ้า", "en": "Many borrow from a new lender to pay the old one, and the debt multiplies."},
+  {"id": 9, "scene": "q3", "whoosh": true, "th": "ไม่จ่าย เขาจะมาทำร้าย ต้องยอมจ่ายทุกบาท จริงหรือมั่ว", "en": "If you don't pay, they'll hurt you, so you must pay every baht. True or false?"},
+  {"id": 10, "scene": "a3", "th": "มั่วครับ ขู่หรือทำร้ายเพื่อให้จ่ายดอกเถื่อน อาจผิดฐานกรรโชก และการคิดดอกเกินกฎหมาย คนปล่อยกู้มีโทษจำคุกสูงสุดสองปี โดนขู่ถึงบ้าน โทรหนึ่งเก้าหนึ่งได้ทันที", "en": "False. Threats to collect illegal interest may be extortion, and lenders face up to 2 years in jail. Threatened at home? Call 191."},
+  {"id": 11, "scene": "q4", "whoosh": true, "mood": "hope", "th": "เป็นหนี้นอกระบบแล้ว ไม่มีใครช่วยได้ จริงหรือมั่ว", "en": "Once you owe a loan shark, no one can help. True or false?"},
+  {"id": 12, "scene": "a4", "th": "มั่วครับ ลงทะเบียนแก้หนี้นอกระบบได้ที่อำเภอ หรือโทรศูนย์ดำรงธรรมหนึ่งห้าหกเจ็ด ให้เจ้าหน้าที่ไกล่เกลี่ยให้ เคยไกล่เกลี่ยสำเร็จไปแล้วกว่าสองหมื่นหนึ่งพันราย", "en": "False. Register informal debt at your district office or call Damrongdhama 1567 for mediation. Over 21,000 cases have been settled."},
+  {"id": 13, "scene": "a4_pico", "th": "ถ้าจำเป็นต้องกู้จริงๆ เลือกพิโกไฟแนนซ์ที่มีใบอนุญาต ดอกรวมค่าธรรมเนียมไม่เกินสามสิบหกเปอร์เซ็นต์ต่อปี", "en": "If you must borrow, choose a licensed pico-finance lender, capped at 36% a year including fees."},
+  {"id": 14, "scene": "question", "whoosh": true, "th": "แล้วคุณล่ะ ข้อไหนเดาผิดบ้าง คอมเมนต์บอกกันหน่อยครับ", "en": "Which ones did you guess wrong? Tell us in the comments."},
+  {"id": 15, "scene": "follow", "th": "กดติดตามไว้ มีเรื่องรู้ทันโจรแบบนี้มาเล่าให้ฟังอีกเรื่อยๆ ครับ", "en": "Follow for more ways to stay ahead of scammers."}
+]

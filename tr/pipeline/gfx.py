@@ -448,3 +448,11 @@ def bg_living():
             p.circle(920 + dx, 900 + dy, 45, fill=(90, 170, 100, 255), width=5)
     im.alpha_composite(canvas(draw))
     return im
+
+
+# chibi characters (user choice, Dec 2026) replace the old stick figures
+try:
+    import chibi as _chibi
+    character = _chibi.character
+except ImportError:  # pragma: no cover
+    pass

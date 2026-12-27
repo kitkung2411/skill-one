@@ -1,0 +1,15 @@
+[
+  {"id": 1, "scene": "hook", "th": "ได้โบนัสสามหมื่น แต่มีหนี้บัตรสามหมื่น เก็บเงินไว้ก่อน อาจเสียเงินฟรีเกือบห้าพันบาทต่อปีครับ", "en": "A 30,000 bonus and 30,000 of card debt. Keeping the cash could cost you almost 5,000 a year."},
+  {"id": 2, "scene": "doors", "whoosh": true, "th": "มีสามทางเลือก ลองทายในใจก่อนว่าคุณจะเลือกทางไหน", "en": "Three choices. Guess which one you'd pick."},
+  {"id": 3, "scene": "door_a", "whoosh": true, "th": "ทางเอ เก็บทั้งหมดไว้ในออมทรัพย์ ดอกราวศูนย์จุดสองห้าเปอร์เซ็นต์ สามหมื่นได้ดอกปีละแค่เจ็ดสิบห้าบาท", "en": "Option A: keep it all in savings at about 0.25%. 30,000 earns just 75 baht a year."},
+  {"id": 4, "scene": "door_a2", "th": "แต่หนี้บัตรดอกสิบหกเปอร์เซ็นต์ หนี้สามหมื่นเสียดอกราวสี่พันแปดร้อยบาทต่อปี ได้น้อย เสียเยอะ", "en": "But card debt at 16% costs about 4,800 a year. Earn little, lose a lot."},
+  {"id": 5, "scene": "door_b", "whoosh": true, "th": "ทางบี เอาไปปิดหนี้ทั้งหมด ดอกหยุดเดินทันที", "en": "Option B: pay off the whole debt. Interest stops right away."},
+  {"id": 6, "scene": "door_b2", "th": "แต่ถ้าเดือนหน้ารถเสีย หรือป่วย ไม่มีเงินสำรองเลย สุดท้ายต้องรูดบัตรใหม่ หนี้กลับมาที่เดิม", "en": "But if the car breaks or you get sick next month, there's no buffer. You swipe again and the debt is back."},
+  {"id": 7, "scene": "door_c", "whoosh": true, "th": "ทางซี แบ่งเงิน เก็บสำรองฉุกเฉินไว้ก่อนสักก้อน แล้วที่เหลือโปะหนี้ที่ดอกแพงที่สุด", "en": "Option C: split it. Keep an emergency fund first, then put the rest on the most expensive debt."},
+  {"id": 8, "scene": "answer", "whoosh": true, "mood": "hope", "th": "ถ้ายังไม่มีเงินสำรองเลย ทางซีปลอดภัยที่สุด ถ้ามีเงินสำรองอยู่แล้ว ทางบีคุ้มที่สุด ส่วนทางเอ ไม่คุ้ม ถ้าหนี้ยังคิดดอกสูง", "en": "No emergency fund yet? C is safest. Already have one? B pays off most. A isn't worth it while the debt charges high interest."},
+  {"id": 9, "scene": "zero", "whoosh": true, "th": "แต่ถ้าหนี้นั้นเป็นผ่อนศูนย์เปอร์เซ็นต์ ไม่ต้องรีบโปะ จ่ายตรงงวดก็พอ", "en": "If the debt is a 0% installment plan, no rush. Just pay on time."},
+  {"id": 10, "scene": "todo", "whoosh": true, "th": "ก่อนตัดสินใจ เรียงหนี้จากดอกแพงไปถูก โปะตัวแพงก่อน และอย่าเพิ่งเอาโบนัสไปซื้อของจนหมด", "en": "Before deciding, rank debts from highest to lowest rate and pay the priciest first. Don't spend the whole bonus on shopping."},
+  {"id": 11, "scene": "hotline", "th": "ถ้าหนี้เยอะจนจ่ายไม่ไหว ปรึกษาแบงก์ชาติ หนึ่งสองหนึ่งสาม", "en": "If debts are too much to handle, call the Bank of Thailand at 1213."},
+  {"id": 12, "scene": "ask", "whoosh": true, "th": "แล้วคุณล่ะ ได้โบนัสจะเลือกทางไหน เอ บี หรือซี คอมเมนต์บอกกันหน่อยครับ", "en": "How about you? A, B, or C? Tell us in the comments."},
+  {"id": 13, "scene": "follow", "th": "กดติดตามไว้ มีเรื่องเงินใกล้ตัวแบบนี้มาเล่าอีกเรื่อยๆ ครับ", "en": "Follow for more everyday money stories."}
+]

@@ -1,0 +1,22 @@
+[
+  {"id": 1, "scene": "hook", "th": "กู้แอปเถื่อนแล้วบิด ผิดไหม", "en": "Borrowed from an illegal loan app and skipped out. Is that a crime?"},
+  {"id": 2, "scene": "four_points", "whoosh": true, "th": "จำสี่ข้อนี้ไว้ครับ", "en": "Remember these four points."},
+  {"id": 3, "scene": "s1_civil", "whoosh": true, "th": "ข้อหนึ่ง ไม่จ่ายหนี้ ไม่ติดคุก เพราะหนี้เงินกู้เป็นคดีแพ่ง", "en": "One: unpaid debt won't put you in jail. A loan is a civil matter."},
+  {"id": 4, "scene": "s1_threat", "th": "ที่เขาขู่ว่าจะแจ้งจับ ส่วนใหญ่แค่ขู่ให้กลัว", "en": "Threats to have you arrested are mostly just scare tactics."},
+  {"id": 5, "scene": "s1_except", "th": "ยกเว้นเราใช้ชื่อคนอื่นหรือหลอกเขาตั้งแต่แรก แบบนั้นอีกเรื่อง", "en": "Unless you used someone else's name or lied from the start. That's different."},
+  {"id": 6, "scene": "s2_void", "whoosh": true, "th": "ข้อสอง ดอกเบี้ยเป็นโมฆะ", "en": "Two: the interest is void."},
+  {"id": 7, "scene": "s2_cap", "th": "คนปล่อยกู้ที่ไม่มีใบอนุญาต คิดได้ไม่เกินสิบห้าเปอร์เซ็นต์ต่อปี", "en": "An unlicensed lender can charge at most 15% a year."},
+  {"id": 8, "scene": "s2_penalty", "th": "เกินเมื่อไหร่ ดอกทั้งหมดเป็นโมฆะ และคนปล่อยกู้เองมีโทษจำคุกสูงสุดสองปี ปรับสองแสน", "en": "Go over it and all interest is void, and the lender faces up to 2 years in jail and a 200,000 baht fine."},
+  {"id": 9, "scene": "s3_principal", "whoosh": true, "th": "ข้อสาม แต่เงินต้นยังเป็นหนี้ และนับจากเงินที่ได้จริง", "en": "Three: you still owe the principal, counted from the cash you actually got."},
+  {"id": 10, "scene": "s3_math", "th": "กู้สามหมื่น ได้มาหมื่นแปด หนี้จริงคือหมื่นแปด", "en": "Borrow 30,000, receive 18,000, and the real debt is 18,000."},
+  {"id": 11, "scene": "s3_paid", "th": "ดอกที่จ่ายไปแล้ว นักกฎหมายหลายคนบอกว่าหักจากเงินต้นได้ แต่ขึ้นกับแต่ละกรณี", "en": "Many lawyers say interest already paid can come off the principal, but it depends on the case."},
+  {"id": 12, "scene": "s4_shame", "whoosh": true, "th": "ข้อสี่ ทวงผิดกฎหมาย เราแจ้งความได้ เอาหนี้ไปบอกเพื่อนหรือที่ทำงาน หรือประจานในโซเชียล", "en": "Four: illegal collection can be reported. Telling your friends or workplace, or shaming you online,"},
+  {"id": 13, "scene": "s4_law", "th": "ผิดกฎหมายทวงหนี้ จำคุกสูงสุดหนึ่งปี", "en": "breaks the Debt Collection Act, up to 1 year in jail."},
+  {"id": 14, "scene": "s4_extort", "th": "ถ้าขู่ให้จ่ายดอกเถื่อน อาจผิดฐานกรรโชก", "en": "Threatening you to pay illegal interest may be extortion."},
+  {"id": 15, "scene": "todo_intro", "whoosh": true, "th": "แทนที่จะบิดเงียบ ทำแบบนี้ครับ", "en": "Instead of quietly disappearing, do this."},
+  {"id": 16, "scene": "todo_list", "th": "เก็บแชตกับสลิปทุกใบ หยุดกู้ที่ใหม่มาโปะ อย่าส่งบัตรหรือเซลฟี่เพิ่ม", "en": "Keep every chat and slip, stop borrowing to pay old loans, and don't send more ID photos or selfies."},
+  {"id": 17, "scene": "mediate", "th": "แล้วโทรศูนย์ดำรงธรรมหนึ่งห้าหกเจ็ด ขอไกล่เกลี่ยหนี้ที่อำเภอ", "en": "Then call Damrongdhama at 1567 and ask for debt mediation at your district office."},
+  {"id": 18, "scene": "hotlines", "th": "ถ้าโดนขู่ แจ้งหนึ่งเก้าหนึ่ง หรือหนึ่งสี่สี่หนึ่งได้เลย", "en": "If you're threatened, call 191 or 1441."},
+  {"id": 19, "scene": "question", "whoosh": true, "th": "แล้วคุณคิดว่า เงินต้นจากแอปเถื่อน ควรคืนไหม คอมเมนต์บอกกันหน่อยครับ", "en": "Should the principal from an illegal app be repaid? Tell us in the comments."},
+  {"id": 20, "scene": "follow", "th": "กดติดตามไว้ มีเรื่องรู้ทันโจรแบบนี้มาเล่าให้ฟังอีกเรื่อยๆ ครับ", "en": "Follow for more ways to stay ahead of scammers."}
+]

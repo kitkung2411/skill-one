@@ -1,0 +1,64 @@
+[
+ {
+  "id": 1,
+  "scene": "hook",
+  "mood": "hope",
+  "th": "โลโก้วีซ่าหรือมาสเตอร์การ์ดบนบัตร ไม่ได้บอกเลยว่าบัตรไหนดอกถูกกว่าครับ",
+  "en": "The Visa or Mastercard logo on your card says nothing about which one charges less interest."
+ },
+ {
+  "id": 2,
+  "scene": "road",
+  "whoosh": true,
+  "th": "ลองนึกภาพว่าการรูดบัตรหนึ่งครั้ง คือการส่งเงินไปตามถนน",
+  "en": "Picture every card swipe as money travelling along a road."
+ },
+ {
+  "id": 3,
+  "scene": "d1",
+  "whoosh": true,
+  "th": "ข้อแรก โลโก้คือชื่อถนน วีซ่ากับมาสเตอร์การ์ดเป็นเครือข่ายชำระเงิน ทำหน้าที่ส่งข้อมูลจากบัตรเราไปถึงร้านค้า แต่ไม่ได้ออกบัตรเอง คนออกบัตรคือธนาคาร",
+  "en": "One: the logo is the road's name. Visa and Mastercard are payment networks carrying data from your card to the shop. They don't issue cards; banks do."
+ },
+ {
+  "id": 4,
+  "scene": "d2",
+  "whoosh": true,
+  "th": "ข้อสอง คนตั้งกติกาคือธนาคาร ดอกเบี้ย ค่าธรรมเนียมรายปี วงเงิน และคะแนนสะสม ธนาคารเป็นคนกำหนด บัตรของธนาคารเดียวกัน จะโลโก้ไหน ดอกก็คิดตามที่ธนาคารตั้ง",
+  "en": "Two: the bank sets the rules: interest, annual fee, limit and points. Same bank, either logo, the interest is what the bank sets."
+ },
+ {
+  "id": 5,
+  "scene": "d3",
+  "whoosh": true,
+  "th": "ข้อสาม ถนนสองสายนี้ไปได้แทบทุกที่ วีซ่าใช้ได้กว่าสองร้อยประเทศ มาสเตอร์การ์ดกว่าสองร้อยสิบประเทศ",
+  "en": "Three: both roads go almost everywhere. Visa in 200+ countries, Mastercard in 210+."
+ },
+ {
+  "id": 6,
+  "scene": "d3b",
+  "th": "ที่ต่างกันจริงคือสิทธิประโยชน์ตามระดับบัตร อย่างโกลด์ แพลทินัม หรือระดับสูงกว่านั้น และอัตราแลกเงินตอนรูดต่างประเทศ ที่อาจต่างกันเล็กน้อย",
+  "en": "The real differences: perks by card tier like Gold, Platinum and above, and exchange rates abroad that may differ slightly."
+ },
+ {
+  "id": 7,
+  "scene": "d4",
+  "whoosh": true,
+  "th": "ข้อสี่ สัญลักษณ์อื่นบนบัตร ชิปสีทองคือตัวเก็บข้อมูลที่ปลอดภัยกว่าแถบแม่เหล็ก ส่วนรูปคลื่นสี่เส้น แปลว่าแตะจ่ายได้",
+  "en": "Four: other symbols. The gold chip stores data more securely than the magnetic stripe, and the four-wave icon means tap to pay."
+ },
+ {
+  "id": 8,
+  "scene": "choose",
+  "whoosh": true,
+  "th": "แล้วควรเลือกอะไร เลือกจากธนาคารและเงื่อนไขบัตร ดูค่าธรรมเนียมรายปี สิทธิที่ได้ใช้จริง ถ้าเที่ยวต่างประเทศบ่อย มีสองเครือข่ายติดไว้สำรอง และสำคัญที่สุด จ่ายเต็มทุกเดือน ไม่งั้นโลโก้ไหนก็โดนดอก",
+  "en": "So which to pick? Choose by bank and card terms: annual fee, perks you'll actually use. Travel often? Keep both networks. Most important: pay in full every month, or any logo charges interest."
+ },
+ {
+  "id": 9,
+  "scene": "ask",
+  "whoosh": true,
+  "th": "แล้วคุณล่ะ ถือบัตรโลโก้ไหนอยู่ คอมเมนต์บอกกันหน่อยครับ",
+  "en": "Which logo is on your card? Tell us in the comments."
+ }
+]

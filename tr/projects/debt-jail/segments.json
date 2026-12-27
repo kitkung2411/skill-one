@@ -1,0 +1,16 @@
+[
+  {"id": 1, "scene": "hook", "th": "ไม่มีเงินจ่ายหนี้ ติดคุกไหม", "en": "Can't pay your debt. Will you go to jail?"},
+  {"id": 2, "scene": "four_points", "whoosh": true, "th": "คำตอบคือไม่ติดครับ แต่ต้องรู้สี่ข้อนี้", "en": "No, you won't. But know these four points."},
+  {"id": 3, "scene": "s1_civil", "whoosh": true, "th": "ข้อหนึ่ง หนี้เงินกู้กับหนี้บัตรเครดิตเป็นคดีแพ่ง ไม่มีเงินจ่ายไม่ใช่ความผิดอาญา", "en": "One: loans and credit card debt are civil matters. Being unable to pay is not a crime."},
+  {"id": 4, "scene": "s1_contract", "th": "ถึงในสัญญาจะเขียนว่าไม่จ่ายติดคุก ก็สร้างความผิดอาญาขึ้นมาไม่ได้", "en": "Even if the contract says you'll go to jail, it can't create a crime."},
+  {"id": 5, "scene": "s2_sue", "whoosh": true, "th": "ข้อสอง แต่เจ้าหนี้ฟ้องได้ ถ้าศาลสั่งให้จ่ายแล้วยังไม่จ่าย ก็ยึดทรัพย์ หรืออายัดเงินเดือนได้", "en": "Two: but the creditor can sue. If you still don't pay after a court order, assets or salary can be seized."},
+  {"id": 6, "scene": "s2_salary", "th": "คนทำงานเอกชน เงินเดือนสองหมื่นแรกยึดไม่ได้ ยึดได้เฉพาะส่วนที่เกิน ส่วนเงินเดือนข้าราชการยึดไม่ได้เลย", "en": "For private employees, the first 20,000 a month is protected. Government salaries can't be seized at all."},
+  {"id": 7, "scene": "s3_fraud", "whoosh": true, "th": "ข้อสาม ที่ติดคุกได้จริง คือการโกง", "en": "Three: what can really send you to jail is cheating."},
+  {"id": 8, "scene": "s3_law", "th": "เช่น โดนฟ้องแล้วแอบโอนหรือซ่อนทรัพย์หนีเจ้าหนี้ ผิดฐานโกงเจ้าหนี้ จำคุกสูงสุดสองปี หรือตั้งใจหลอกยืมเงินตั้งแต่แรก แบบนั้นเป็นฉ้อโกง", "en": "Hiding assets after being sued is defrauding creditors, up to 2 years. Borrowing with intent to cheat from the start is fraud."},
+  {"id": 9, "scene": "s4_summons", "whoosh": true, "th": "ข้อสี่ อย่าหนีหมายศาล", "en": "Four: don't run from a court summons."},
+  {"id": 10, "scene": "s4_default", "th": "ถ้าไม่ไปศาล ศาลอาจตัดสินไปตามที่เจ้าหนี้ขอ เราเสียโอกาสต่อรองทั้งหมด", "en": "Skip court and it may rule as the creditor asks. You lose every chance to negotiate."},
+  {"id": 11, "scene": "todo", "whoosh": true, "th": "ได้หมายศาลแล้ว ไปตามนัด ขอไกล่เกลี่ยผ่อนตามที่ไหว ถ้าเป็นหนี้ธนาคารหรือบัตร ปรึกษาแบงก์ชาติที่หนึ่งสองหนึ่งสามได้", "en": "Got a summons? Go, and ask for mediation on a plan you can afford. For bank or card debt, call the Bank of Thailand at 1213.", "mood": "hope"},
+  {"id": 12, "scene": "threat", "th": "และถ้าโดนขู่ว่าจะให้ตำรวจมาจับ นั่นไม่ใช่หมายจับ เก็บข้อความไว้แจ้งความได้ครับ", "en": "And a threat that police will arrest you is not an arrest warrant. Keep the messages and report it."},
+  {"id": 13, "scene": "question", "whoosh": true, "th": "แล้วคุณล่ะ เคยโดนขู่ว่าไม่จ่ายจะติดคุกไหม คอมเมนต์บอกกันหน่อยครับ", "en": "Have you ever been threatened with jail over a debt? Tell us in the comments."},
+  {"id": 14, "scene": "follow", "th": "กดติดตามไว้ มีเรื่องเงินใกล้ตัวแบบนี้มาเล่าให้ฟังอีกเรื่อยๆ ครับ", "en": "Follow for more everyday money tips."}
+]
